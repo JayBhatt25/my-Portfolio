@@ -97,11 +97,12 @@
    ```
 
 3. **Set up environment variables**
-   Create a `.env` file in the root directory and add your EmailJS credentials:
+   Create a `.env` file in the root directory and add your EmailJS credentials and Firebase API key:
    ```env
    REACT_APP_EMAILJS_SERVICE_ID=your_service_id
    REACT_APP_EMAILJS_TEMPLATE_ID=your_template_id
    REACT_APP_EMAILJS_USER_ID=your_user_id
+   REACT_APP_FIREBASE_API_KEY_JAY_BHATT_PORTFOLIO=your_firebase_web_api_key
    ```
 
 4. **Start the development server**
